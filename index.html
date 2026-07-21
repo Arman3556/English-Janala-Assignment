@@ -1,12 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>English Janala</title>
+    <!-- Page Icon -->
+    <link rel="icon" href="./assets/english-language.png">
+
+    <!-- DaisyUI and TailwindCSS integration -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/5524a4a3b2.js"></script>
+
+    <!-- Poppins Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bangla Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        .poppins-regular {
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .bangla-font {
+            font-family: "Hind Siliguri", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+    </style>
+
 </head>
-<body>
-    <h1>English Janala</h1>
-    
+
+<body class="mx-auto poppins-regular">
+
+    <header class="px-6">
+
+        <nav class="fixed top-0 left-0 w-full z-50 border-b border-sky-400">
+            <div class="navbar bg-base-100 shadow-sm justify-between">
+                <div class="">
+                    <a href="" onclick="window.location.reload()" class="btn border-none text-lg font-semibold ">English
+                        <img src="./assets/logo.png" alt="">
+                        <span class="bangla-font">জানালা</span></a>
+                </div>
+
+                <div class="px-4">
+                    <button class="btn btn-sm hover:bg-indigo-100 border rounded-sm border-[#422AD5]">
+                        <i class="fa-solid fa-circle-question text-[#422AD5]"></i>
+                        <span class="hidden sm:inline">FAQ</span></button>
+                    <button class="btn btn-sm hover:bg-indigo-100 border rounded-sm border-[#422AD5]">
+                        <i class="fa-solid fa-book-open text-[#422AD5]"></i>
+                        <span class="hidden sm:inline">Learn</span></button>
+                    <button class="btn btn-sm hover:bg-indigo-100 border rounded-sm border-[#422AD5]">
+                        <i class="fa-solid fa-arrow-right-from-bracket text-[#422AD5]"></i>
+                        <span class="hidden sm:inline">Logout</span></button>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+
+    <main class="py-12">
+
+        <!-- Caution: Only banner and footer in the initial load -->
+        <!-- After login, nav, main and footer will be visible, banner will be hidden -->
+
+        <!-- Hero Section -->
+        <section class="flex flex-col-reverse md:flex-row gap-10 justify-between items-center w-11/12 mx-auto">
+            <div class="content flex-1 text-center md:text-left">
+                <h2 class="text-4xl font-bold mb-8">
+                    <span class="text-sky-400">English</span> is Easy!!
+                </h2>
+                <p class="bangla-font mb-2">
+                    আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
+                    আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে
+                    অন্য একটি Level এ
+                </p>
+                <input class="input input-md mt-2 " type="text" placeholder="Enter your name" name="" id="">
+                <br>
+                <input class="input input-md mt-2" type="password" placeholder="Enter login code" name="" id="">
+                <br>
+                <button class="btn btn-primary mt-2">Get Started</button>
+            </div>
+            <div class="image flex-1">
+                <img src="./assets/hero-student.png" alt="" />
+            </div>
+        </section>
+
+
+
+        <!-- Learn Vocabulary Section -->
+        <section class="py-10 w-11/12 mx-auto">
+
+            <h2 class="text-4xl font-bold mb-8 text-center">
+                <span class="text-sky-400">Let's</span> Learn Vocabulary
+            </h2>
+
+            <div class="flex flex-row flex-wrap gap-2 justify-center items-center mb-8">
+                <button class="btn btn-outline btn-primary">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    Lesson 1</button>
+                <button class="btn btn-outline btn-primary">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    Lesson 2</button>
+                <button class="btn btn-outline btn-primary">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    Lesson 3</button>
+                <button class="btn btn-outline btn-primary">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    Lesson 4</button>
+                <button class="btn btn-outline btn-primary">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    Lesson 5</button>
+                <button class="btn btn-outline btn-primary">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    Lesson 6</button>
+                <button class="btn btn-outline btn-primary">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    Lesson 7</button>
+
+            </div>
+
+            <!-- Vocab Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 px-4-3 px-4">
+
+                <div class="card bg-[#422AD5] text-white shadow-lg hover:shadow-2xl hover:-translate-y-1">
+                    <div class="card-body">
+                        <div class="text-center py-2 gap-2">
+                            <h2 class="text-xl font-semibold">Eager</h2>
+                            <p class="mt-2 font-light">Meaning / Pronunciation
+                            </p>
+                            <p class="bangla-font text-2xl mt-2">"আগ্রহী / ইগার" </p>
+                        </div>
+
+                        <div class="card-actions justify-between">
+                            <button class="btn btn-square">
+                                <i class="fa-solid fa-circle-info"></i>
+                            </button>
+                            <button class="btn btn-square">
+                                <i class="fa-solid fa-volume"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+        <!-- FAQ - Accordion Section -->
+        <section class="mt-12 w-11/12 mx-auto p-2">
+            <!-- Section Title -->
+            <h2 class="text-4xl font-bold mb-8 text-center"> <span class="text-sky-400">Frequently</span> Asked
+                Questions</h2>
+
+                <!-- QnAs -->
+            <div class="">
+                <div class="collapse collapse-plus bg-base-100 mb-1 border border-[#422AD5]">
+                    <input type="radio" name="my-accordion-3" checked="checked" />
+                    <div class="collapse-title font-semibold">What is the difference between var, let and const?</div>
+                    <div class="collapse-content text-sm text-slate-700">var is function-scoped, can be redeclared, and is hoisted
+                        (initialized as undefined). let is block-scoped, cannot be redeclared in the same scope, and is
+                        hoisted but not initialized (Temporal Dead Zone). const is block-scoped like let, but cannot be
+                        reassigned after declaration (its value is constant, though objects/arrays can be mutated).
+                    </div>
+                </div>
+                <div class="collapse collapse-plus bg-base-100 mb-1 border border-[#422AD5]">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title font-semibold">What is the difference between map(), forEach(), and
+                        filter()?
+                    </div>
+                    <div class="collapse-content text-sm text-slate-700">map() creates a new array by transforming each element,
+                        returns
+                        the new array. forEach() executes a function on each element but returns undefined (used for
+                        side
+                        effects). filter() creates a new array containing only elements that pass a test condition. Both
+                        map() and filter() return new arrays; forEach() does not.</div>
+                </div>
+                <div class="collapse collapse-plus bg-base-100 mb-1 border border-[#422AD5]">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title font-semibold">What are arrow functions and how are they different from
+                        regular functions?</div>
+                    <div class="collapse-content text-sm text-slate-700">Arrow functions (() => {}) have a shorter syntax, do not have
+                        their own this (they inherit this from the outer scope), cannot be used as constructors (no
+                        new),
+                        and don't have the arguments object. Regular functions have their own this binding, can be used
+                        as
+                        constructors, and have access to arguments.</div>
+                </div>
+                <div class="collapse collapse-plus bg-base-100 mb-1 border border-[#422AD5]">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title font-semibold">How do Javascript Promises work?</div>
+                    <div class="collapse-content text-sm text-slate-700">A Promise represents a future value. It has three states:
+                        pending,
+                        fulfilled (resolved), or rejected. You create a Promise with new Promise((resolve, reject) =>
+                        {}).
+                        Use .then() for success, .catch() for errors, and .finally() for cleanup. Promises allow
+                        chaining
+                        and help avoid callback hell. They are async and microtask-queued (run after current sync code).
+
+                    </div>
+                </div>
+                <div class="collapse collapse-plus bg-base-100 mb-1 border border-[#422AD5]">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title font-semibold">How does closure works in Javascript?</div>
+                    <div class="collapse-content text-sm text-slate-700">A closure is created when an inner function retains access to
+                        its
+                        outer function's variables even after the outer function has finished executing. It "closes
+                        over"
+                        the scope. This allows data encapsulation, private variables, and function factories. Example:
+                        function outer() { let x = 5; return function inner() { console.log(x); }; } – inner remembers x
+                        even after outer returns.</div>
+                </div>
+            </div>
+
+
+        </section>
+
+
+
+
+    </main>
+
+
+
+    <footer class="footer flex flex-col sm:flex-row sm:justify-between justify-between bg-black text-white sm:footer-horizontal sm:p-8 p-14">
+        <aside>
+
+            <p class="flex flex-1 items-center">
+                English
+                <img src="./assets/logo.png" alt="">
+                <span class="bangla-font">জানালা</span>
+            </p>
+            <p class="bangla-font">ইংরেজি শিখুন সহজে</p>
+            <p>Providing ED-Tech Applications since 2025</p>
+        </aside>
+
+        <nav>
+            <h6 class="footer-title">Social</h6>
+            <div class="grid grid-flow-col gap-4">
+                <a href="" target="_blank">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="" target="_blank">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+                <a href="" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+            </div>
+        </nav>
+    </footer>
+
+
+
+    <script src="./index.js"></script>
 </body>
+
 </html>

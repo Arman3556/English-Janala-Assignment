@@ -40,6 +40,13 @@
             font-weight: 400;
             font-style: normal;
         }
+
+        #faq-section,
+        #vocabulary-section {
+            scroll-margin-top: 4rem;
+            /* roughly matches navbar height */
+        }
+
     </style>
 
 </head>
@@ -48,7 +55,7 @@
 
     <header class="px-6">
 
-        <nav class="fixed top-0 left-0 w-full z-50 border-b border-sky-400">
+        <nav id="main-navbar" class="hidden fixed top-0 left-0 w-full z-50 border-b border-sky-400">
             <div class="navbar bg-base-100 shadow-sm justify-between">
                 <div class="">
                     <a href="" onclick="window.location.reload()" class="btn border-none text-lg font-semibold ">English
@@ -57,13 +64,13 @@
                 </div>
 
                 <div class="px-4">
-                    <button class="btn btn-sm hover:bg-indigo-100 border rounded-sm border-[#422AD5]">
+                    <button id="faq-btn" class="btn btn-sm hover:bg-indigo-100 border rounded-sm border-[#422AD5]">
                         <i class="fa-solid fa-circle-question text-[#422AD5]"></i>
                         <span class="hidden sm:inline">FAQ</span></button>
-                    <button class="btn btn-sm hover:bg-indigo-100 border rounded-sm border-[#422AD5]">
+                    <button id="learn-btn" class="btn btn-sm hover:bg-indigo-100 border rounded-sm border-[#422AD5]">
                         <i class="fa-solid fa-book-open text-[#422AD5]"></i>
                         <span class="hidden sm:inline">Learn</span></button>
-                    <button class="btn btn-sm hover:bg-indigo-100 border rounded-sm border-[#422AD5]">
+                    <button id="logout-btn" class="btn btn-sm hover:bg-indigo-100 border rounded-sm border-[#422AD5]">
                         <i class="fa-solid fa-arrow-right-from-bracket text-[#422AD5]"></i>
                         <span class="hidden sm:inline">Logout</span></button>
                 </div>
@@ -73,13 +80,14 @@
     </header>
 
 
-    <main class="py-12">
+    <main id="main-content" class="">
 
         <!-- Caution: Only banner and footer in the initial load -->
         <!-- After login, nav, main and footer will be visible, banner will be hidden -->
 
-        <!-- Hero Section -->
-        <section class="flex flex-col-reverse md:flex-row gap-10 justify-between items-center w-11/12 mx-auto">
+        <!-- Banner Section -->
+        <section id="banner-section"
+            class="flex flex-col-reverse md:flex-row gap-10 justify-between items-center w-11/12 mx-auto">
             <div class="content flex-1 text-center md:text-left">
                 <h2 class="text-4xl font-bold mb-8">
                     <span class="text-sky-400">English</span> is Easy!!
@@ -89,11 +97,12 @@
                     আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে
                     অন্য একটি Level এ
                 </p>
-                <input class="input input-md mt-2 " type="text" placeholder="Enter your name" name="" id="">
+                <input class="input input-md mt-2 " type="text" placeholder="Enter your name" name="" id="name-input">
                 <br>
-                <input class="input input-md mt-2" type="password" placeholder="Enter login code" name="" id="">
+                <input class="input input-md mt-2" type="password" placeholder="Enter login code" name=""
+                    id="password-input">
                 <br>
-                <button class="btn btn-primary mt-2">Get Started</button>
+                <button id="login-btn" class="btn btn-primary mt-2">Get Started</button>
             </div>
             <div class="image flex-1">
                 <img src="./assets/hero-student.png" alt="" />
@@ -101,36 +110,15 @@
         </section>
 
 
-
         <!-- Learn Vocabulary Section -->
-        <section class="py-10 w-11/12 mx-auto">
+        <section id="vocabulary-section" class=" hidden py-10 w-11/12 mx-auto">
 
             <h2 class="text-4xl font-bold mb-8 text-center">
                 <span class="text-sky-400">Let's</span> Learn Vocabulary
             </h2>
 
-            <div class="flex flex-row flex-wrap gap-2 justify-center items-center mb-8">
-                <button class="btn btn-outline btn-primary">
-                    <i class="fa-solid fa-book-open-reader"></i>
-                    Lesson 1</button>
-                <button class="btn btn-outline btn-primary">
-                    <i class="fa-solid fa-book-open-reader"></i>
-                    Lesson 2</button>
-                <button class="btn btn-outline btn-primary">
-                    <i class="fa-solid fa-book-open-reader"></i>
-                    Lesson 3</button>
-                <button class="btn btn-outline btn-primary">
-                    <i class="fa-solid fa-book-open-reader"></i>
-                    Lesson 4</button>
-                <button class="btn btn-outline btn-primary">
-                    <i class="fa-solid fa-book-open-reader"></i>
-                    Lesson 5</button>
-                <button class="btn btn-outline btn-primary">
-                    <i class="fa-solid fa-book-open-reader"></i>
-                    Lesson 6</button>
-                <button class="btn btn-outline btn-primary">
-                    <i class="fa-solid fa-book-open-reader"></i>
-                    Lesson 7</button>
+            <div id="lesson-buttons-container" class="flex flex-row flex-wrap gap-2 justify-center items-center mb-8">
+ 
 
             </div>
 
@@ -164,20 +152,19 @@
         </section>
 
 
-
-
         <!-- FAQ - Accordion Section -->
-        <section class="mt-12 w-11/12 mx-auto p-2">
+        <section id="faq-section" class="hidden mt-12 w-11/12 mx-auto p-2">
             <!-- Section Title -->
             <h2 class="text-4xl font-bold mb-8 text-center"> <span class="text-sky-400">Frequently</span> Asked
                 Questions</h2>
 
-                <!-- QnAs -->
+            <!-- QnAs -->
             <div class="">
                 <div class="collapse collapse-plus bg-base-100 mb-1 border border-[#422AD5]">
                     <input type="radio" name="my-accordion-3" checked="checked" />
                     <div class="collapse-title font-semibold">What is the difference between var, let and const?</div>
-                    <div class="collapse-content text-sm text-slate-700">var is function-scoped, can be redeclared, and is hoisted
+                    <div class="collapse-content text-sm text-slate-700">var is function-scoped, can be redeclared, and
+                        is hoisted
                         (initialized as undefined). let is block-scoped, cannot be redeclared in the same scope, and is
                         hoisted but not initialized (Temporal Dead Zone). const is block-scoped like let, but cannot be
                         reassigned after declaration (its value is constant, though objects/arrays can be mutated).
@@ -188,7 +175,8 @@
                     <div class="collapse-title font-semibold">What is the difference between map(), forEach(), and
                         filter()?
                     </div>
-                    <div class="collapse-content text-sm text-slate-700">map() creates a new array by transforming each element,
+                    <div class="collapse-content text-sm text-slate-700">map() creates a new array by transforming each
+                        element,
                         returns
                         the new array. forEach() executes a function on each element but returns undefined (used for
                         side
@@ -199,7 +187,8 @@
                     <input type="radio" name="my-accordion-3" />
                     <div class="collapse-title font-semibold">What are arrow functions and how are they different from
                         regular functions?</div>
-                    <div class="collapse-content text-sm text-slate-700">Arrow functions (() => {}) have a shorter syntax, do not have
+                    <div class="collapse-content text-sm text-slate-700">Arrow functions (() => {}) have a shorter
+                        syntax, do not have
                         their own this (they inherit this from the outer scope), cannot be used as constructors (no
                         new),
                         and don't have the arguments object. Regular functions have their own this binding, can be used
@@ -209,7 +198,8 @@
                 <div class="collapse collapse-plus bg-base-100 mb-1 border border-[#422AD5]">
                     <input type="radio" name="my-accordion-3" />
                     <div class="collapse-title font-semibold">How do Javascript Promises work?</div>
-                    <div class="collapse-content text-sm text-slate-700">A Promise represents a future value. It has three states:
+                    <div class="collapse-content text-sm text-slate-700">A Promise represents a future value. It has
+                        three states:
                         pending,
                         fulfilled (resolved), or rejected. You create a Promise with new Promise((resolve, reject) =>
                         {}).
@@ -222,7 +212,8 @@
                 <div class="collapse collapse-plus bg-base-100 mb-1 border border-[#422AD5]">
                     <input type="radio" name="my-accordion-3" />
                     <div class="collapse-title font-semibold">How does closure works in Javascript?</div>
-                    <div class="collapse-content text-sm text-slate-700">A closure is created when an inner function retains access to
+                    <div class="collapse-content text-sm text-slate-700">A closure is created when an inner function
+                        retains access to
                         its
                         outer function's variables even after the outer function has finished executing. It "closes
                         over"
@@ -235,16 +226,14 @@
 
         </section>
 
-
-
-
     </main>
 
 
 
-    <footer class="footer flex flex-col sm:flex-row sm:justify-between justify-between bg-black text-white sm:footer-horizontal sm:p-8 p-14">
-        <aside>
+    <footer
+        class="footer flex flex-col sm:flex-row sm:justify-between justify-between bg-black text-white sm:footer-horizontal sm:p-8 p-14 mt-8">
 
+        <aside>
             <p class="flex flex-1 items-center">
                 English
                 <img src="./assets/logo.png" alt="">
